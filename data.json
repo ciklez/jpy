@@ -2099,6 +2099,16 @@
      "notes": "",
      "amt": 0,
      "done": false
+    },
+    {
+     "kind": "Breakfast",
+     "t": "07:40",
+     "title": "Mcd @ Narita",
+     "desc": "",
+     "notes": "",
+     "amt": 1740,
+     "done": true,
+     "id": "cmx0zuo5n9dup"
     }
    ]
   }
